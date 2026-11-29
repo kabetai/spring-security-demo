@@ -18,3 +18,5 @@ The default arrangement of Spring Boot and Spring Security affords the following
     - Publishes authentication success and failure events
 
 source: [Spring Security - Getting started](https://docs.spring.io/spring-security/reference/servlet/getting-started.html)
+
+Other [spring boot application properties](https://docs.spring.io/spring-boot/appendix/application-properties/index.html#appendix.application-properties.security) that you can set for security
